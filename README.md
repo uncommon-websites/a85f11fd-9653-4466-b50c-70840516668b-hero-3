@@ -1,0 +1,2 @@
+# a85f11fd-9653-4466-b50c-70840516668b-hero-3
+Hero section variant 3 for a85f11fd-9653-4466-b50c-70840516668b
